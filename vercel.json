@@ -1,10 +1,4 @@
 {
-  "builds": [
-    {
-      "src": "index.html",
-      "use": "spa"
-    }
-  ],
   "routes": [
     {
       "src": "/flower.html",
