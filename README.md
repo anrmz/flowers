@@ -95,6 +95,10 @@ This project is maintained with ❤️ for the web community.
 
 ---
 
-**Made by [Your Name/Handle]**
+<div align="center">
+
+Made by **Anouar Mezgualli**
+
+</div>
 
 *An open, accessible project for everyone. No donations requested or required. Just enjoy the flowers!*
