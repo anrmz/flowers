@@ -1,96 +1,84 @@
-<div align="center">
-
 # Flowers for Someone
 
-**A charming, animated web experience for gifting flowers to someone you love.**
+A charming, animated web experience for gifting flowers to someone you love.
 
 Pure HTML, CSS & JavaScript — no frameworks, no build step.
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-fiqtor.github.io/flowers--for--someone-00AEFF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0D1117)](https://fiqtor.github.io/flowers-for-someone/)
-[![License](https://img.shields.io/badge/License-MIT-00AEFF?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=0D1117)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/FIQTOR/flowers-for-someone?style=for-the-badge&color=00AEFF&labelColor=0D1117&logo=github)](https://github.com/FIQTOR/flowers-for-someone/stargazers)
+## 🌟 Quick Summary
 
-<br />
+Open the page, click the button, and watch a beautiful CSS-animated bouquet bloom while "I LOVE U" types itself out letter by letter. No backend, no dependencies, no build tools — just open and enjoy.
 
-<img src="docs/preview-landing.png" alt="Landing page" width="49%" />
-<img src="docs/preview-flower.png" alt="Flower animation" width="49%" />
-
-<sub>Landing page → click **Open** → a CSS-animated bouquet blooms and types out *I LOVE U*.</sub>
-
-</div>
-
----
-
-## What is this?
+## 📋 What is this?
 
 **Flowers for Someone** is a tiny, self-contained website you can send to someone special. It opens on a quiet, starry night scene with a single glowing button. One click reveals a bouquet built entirely from CSS — petals, stems, leaves and lights — while a message types itself out letter by letter.
 
-No backend. No dependencies. No build tools. Just open it and it works.
+> **No tracking, no cookies, no personal data. Completely private.**
 
-## How it works
+## ✨ Features
 
-| Step | Page | What happens |
-| :--: | :--- | :----------- |
-| 1 | `index.html` | Starry night background, glowing **"I Have Something"** title with staggered fade-in, and an **Open** button. |
-| 2 | `flower.html` | A bouquet animates into bloom (pure CSS `@keyframes`), then **"I LOVE U"** types out one character at a time. |
+- 🌙 Starry night background atmosphere
+- 🌺 Pure CSS flower animation (no Canvas, no SVG sprites, just CSS `@keyframes`)
+- 💬 Message types out character by character
+- 💖 "I LOVE U" text effect
+- 📱 Fully responsive — works on mobile and desktop
+- 🚀 No build step, no installation — just open HTML files
+- 🔒 Private — no analytics, no tracking, no external requests
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
+| Technology | Purpose |
+| :--- | :--- |
+| <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" width="32"> | Semantic markup and structure |
+| <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" width="32"> | All animation, gradients, and the flower itself |
+| <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" width="32"> | Title animation and typing effect |
 
-- **HTML5** — semantic markup
-- **CSS3 / SCSS** — all animation, gradients and the flower itself
-- **JavaScript** — the title/typing effects (`js/index.js`, `js/main.js`)
+## 🚀 How to Use
 
-## Run locally
+1. **Clone or download** this repository
+2. **Open `index.html`** in any modern browser
+3. **Click "Open"** and watch the magic happen!
 
-```bash
-# 1. Clone
-git clone https://github.com/FIQTOR/flowers-for-someone.git
-cd flowers-for-someone
+> **Pro tip:** For local development, you can use any static server:
+> ```bash
+> npx serve .
+> # or: python3 -m http.server 8000
+> ```
+> Then visit `http://localhost:8000` and click **Open**.
 
-# 2. Serve (any static server works)
-npx serve .
-# or: python3 -m http.server 8000
-```
+## 🌐 Deploy to Vercel (Free)
 
-Then open <http://localhost:8000> and click **Open**.
+Want to share it with someone via a public link for free? It's easy:
 
-> A local server is recommended over opening `index.html` directly, so the SCSS/CSS and relative asset paths resolve cleanly.
+1. Go to [vercel.com](https://vercel.com) and sign in with GitHub
+2. Click **"Add New Project"** → **"Import Git Repository"**
+3. Select this repository
+4. Vercel will automatically detect it's a static HTML site
+5. Click **Deploy**
 
-## Deploy / Public Access
+Your site will be available at a `.vercel.app` link, absolutely free, forever.
 
-Want to share it with someone via a public link? Watch the step-by-step tutorial on TikTok:
-
- **[How to make it publicly accessible (TikTok Tutorial)](https://www.tiktok.com/@fiqtor/video/7458630692172320005)**
-
-## Project structure
+## 📁 Project Structure
 
 ```
 flowers-for-someone/
-├── index.html            # landing page ("I Have Something")
-├── flower.html           # the animated bouquet + "I LOVE U"
+├── index.html            # Landing page ("I Have Something")
+├── flower.html           # The animated bouquet + "I LOVE U"
 ├── css/
-│   ├── index.css         # landing page styles
-│   └── style.css         # flower animation styles
+│   ├── index.css         # Landing page styles
+│   └── style.css         # Flower animation styles
 ├── scss/
-│   └── style.scss        # source for style.css
+│   └── style.scss        # Source for style.css
 ├── js/
-│   ├── index.js          # staggered title animation
-│   └── main.js           # typing effect for the message
+│   ├── index.js          # Staggered title animation
+│   └── main.js           # Typing effect for the message
 ├── images/
-│   └── gift.png          # favicon
+│   └── gift.png          # Favicon
 └── docs/                 # README screenshots
 ```
 
-## Customize it
+## 🎨 Customize It
 
-Want to make it yours? A few one-line tweaks:
+Want to make it your own? A few one-line tweaks:
 
 | What | Where | Change |
 | :--- | :--- | :--- |
@@ -99,37 +87,14 @@ Want to make it yours? A few one-line tweaks:
 | Typing speed | `js/main.js` | the `setTimeout(..., 300)` delay |
 | Colors | `scss/style.scss` | recompile to `css/style.css` |
 
-## Have a message to send?
+## 📄 License
 
-This repo gets a lot of love letters — and that's wonderful! To keep the issue tracker focused on bugs and features, **personal messages and customisation requests go to [Discussions](https://github.com/FIQTOR/flowers-for-someone/discussions)**.
+Released under the **MIT License** — free to use, modify, and share for personal or commercial projects.
 
-Issue tracker = bugs & feature requests only.
+This project is maintained with ❤️ for the web community.
 
-## Contributing
+---
 
-Contributions, ideas and forks are welcome! Please open an issue (bug/feature) or submit a pull request.
+**Made by [Your Name/Handle]**
 
-1. Fork the project
-2. Create your branch (`git checkout -b feature/amazing-idea`)
-3. Commit your changes (`git commit -m 'feat: add amazing idea'`)
-4. Push and open a Pull Request
-
-## Support this project
-
-If this template helped you make someone smile, your support keeps the flowers blooming 
-
-<div align="center">
-
-<a href="https://saweria.co/fiqtor" target="_blank"><img src="https://img.shields.io/badge/Saweria-Support_Developer-FAAD14?style=for-the-badge&logo=ko-fi&logoColor=black" alt="Saweria" height="45" /></a>
-
-</div>
-
-## License
-
-Released under the [MIT License](LICENSE) — free to use, modify and share.
-
-<div align="center">
-
-Made with and a little CSS magic by [FIQTOR](https://github.com/FIQTOR)
-
-</div>
+*An open, accessible project for everyone. No donations requested or required. Just enjoy the flowers!*
